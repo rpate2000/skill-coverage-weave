@@ -1,0 +1,1 @@
+6,240,000 observations; checksum 373,039,427; scores ≥75: 1,131,689; demo 144,000 latest observations
